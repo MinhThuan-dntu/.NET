@@ -1,0 +1,429 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|d:\\.net\\baocaocuoiky\\baicuoiky\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|solutionrelative:frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|solutionrelative:frmnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|d:\\.net\\baocaocuoiky\\baicuoiky\\frmqrthanhtoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|solutionrelative:frmqrthanhtoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|d:\\.net\\baocaocuoiky\\baicuoiky\\frmphieunhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|solutionrelative:frmphieunhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|d:\\.net\\baocaocuoiky\\baicuoiky\\frmqrthanhtoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|solutionrelative:frmqrthanhtoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|d:\\.net\\baocaocuoiky\\baicuoiky\\frmhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|solutionrelative:frmhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|solutionrelative:frmhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|d:\\.net\\baocaocuoiky\\baicuoiky\\frmhuongdan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|solutionrelative:frmhuongdan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|solutionrelative:frmkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmlinhkien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|solutionrelative:frmlinhkien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|d:\\.net\\baocaocuoiky\\baicuoiky\\frmbaocaodoanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|solutionrelative:frmbaocaodoanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|d:\\.net\\baocaocuoiky\\baicuoiky\\frmlogin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|solutionrelative:frmlogin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|d:\\.net\\baocaocuoiky\\baicuoiky\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|solutionrelative:frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmloailinhkien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|solutionrelative:frmloailinhkien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|d:\\.net\\baocaocuoiky\\baicuoiky\\frmthanhtoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|solutionrelative:frmthanhtoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmthanhtoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|solutionrelative:frmthanhtoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|d:\\.net\\baocaocuoiky\\baicuoiky\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|solutionrelative:frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmnhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|solutionrelative:frmnhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|d:\\.net\\baocaocuoiky\\baicuoiky\\frmdangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|solutionrelative:frmdangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmdangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|solutionrelative:frmdangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|d:\\.net\\baocaocuoiky\\baicuoiky\\frmloailinhkien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|solutionrelative:frmloailinhkien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|d:\\.net\\baocaocuoiky\\baicuoiky\\frmlinhkien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|solutionrelative:frmlinhkien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|d:\\.net\\baocaocuoiky\\baicuoiky\\models\\qllinhkiencontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4712ED29-B71B-466F-A060-973AE75FEEFB}|BaiCuoiKy.csproj|solutionrelative:models\\qllinhkiencontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmPhieuNhap.cs [Design]",
+              "DocumentMoniker": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmPhieuNhap.cs",
+              "RelativeDocumentMoniker": "frmPhieuNhap.cs",
+              "ToolTip": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmPhieuNhap.cs [Design]",
+              "RelativeToolTip": "frmPhieuNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T12:11:31.743Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmHoaDon.cs",
+              "DocumentMoniker": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmHoaDon.cs",
+              "RelativeDocumentMoniker": "frmHoaDon.cs",
+              "ToolTip": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmHoaDon.cs",
+              "RelativeToolTip": "frmHoaDon.cs",
+              "ViewState": "AgIAALgAAAAAAAAAAAAAwNAAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T12:00:22.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmHuongDan.cs [Design]",
+              "DocumentMoniker": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmHuongDan.cs",
+              "RelativeDocumentMoniker": "frmHuongDan.cs",
+              "ToolTip": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmHuongDan.cs [Design]",
+              "RelativeToolTip": "frmHuongDan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T11:56:12.342Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmQRThanhToan.cs",
+              "DocumentMoniker": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmQRThanhToan.cs",
+              "RelativeDocumentMoniker": "frmQRThanhToan.cs",
+              "ToolTip": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmQRThanhToan.cs",
+              "RelativeToolTip": "frmQRThanhToan.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAD4v1YAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T11:55:36.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmQRThanhToan.cs [Design]",
+              "DocumentMoniker": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmQRThanhToan.cs",
+              "RelativeDocumentMoniker": "frmQRThanhToan.cs",
+              "ToolTip": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmQRThanhToan.cs [Design]",
+              "RelativeToolTip": "frmQRThanhToan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T11:52:54.358Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmLogin.cs [Design]",
+              "DocumentMoniker": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmLogin.cs",
+              "RelativeDocumentMoniker": "frmLogin.cs",
+              "ToolTip": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmLogin.cs [Design]",
+              "RelativeToolTip": "frmLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T11:44:40.429Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmBaoCaoDoanhThu.cs",
+              "DocumentMoniker": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmBaoCaoDoanhThu.cs",
+              "RelativeDocumentMoniker": "frmBaoCaoDoanhThu.cs",
+              "ToolTip": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmBaoCaoDoanhThu.cs",
+              "RelativeToolTip": "frmBaoCaoDoanhThu.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAQwBIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T11:43:45.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmLogin.Designer.cs",
+              "DocumentMoniker": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmLogin.Designer.cs",
+              "RelativeDocumentMoniker": "frmLogin.Designer.cs",
+              "ToolTip": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmLogin.Designer.cs",
+              "RelativeToolTip": "frmLogin.Designer.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAQwMMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T11:42:45.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmKhachHang.cs [Design]",
+              "DocumentMoniker": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmKhachHang.cs",
+              "RelativeDocumentMoniker": "frmKhachHang.cs",
+              "ToolTip": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmKhachHang.cs [Design]",
+              "RelativeToolTip": "frmKhachHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T11:42:28.954Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "frmThanhToan.cs",
+              "DocumentMoniker": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmThanhToan.cs",
+              "RelativeDocumentMoniker": "frmThanhToan.cs",
+              "ToolTip": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmThanhToan.cs",
+              "RelativeToolTip": "frmThanhToan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwA0AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T11:39:06.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "frmThanhToan.cs [Design]",
+              "DocumentMoniker": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmThanhToan.cs",
+              "RelativeDocumentMoniker": "frmThanhToan.cs",
+              "ToolTip": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmThanhToan.cs [Design]",
+              "RelativeToolTip": "frmThanhToan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T11:35:13.61Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmHoaDon.cs [Design]",
+              "DocumentMoniker": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmHoaDon.cs",
+              "RelativeDocumentMoniker": "frmHoaDon.cs",
+              "ToolTip": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmHoaDon.cs [Design]",
+              "RelativeToolTip": "frmHoaDon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T11:32:16.868Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmNhanVien.cs [Design]",
+              "DocumentMoniker": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmNhanVien.cs",
+              "RelativeDocumentMoniker": "frmNhanVien.cs",
+              "ToolTip": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmNhanVien.cs [Design]",
+              "RelativeToolTip": "frmNhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T07:16:18.265Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "frmNhaCungCap.cs [Design]",
+              "DocumentMoniker": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmNhaCungCap.cs",
+              "RelativeDocumentMoniker": "frmNhaCungCap.cs",
+              "ToolTip": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmNhaCungCap.cs [Design]",
+              "RelativeToolTip": "frmNhaCungCap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T07:16:15.155Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "frmDangKy.cs",
+              "DocumentMoniker": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmDangKy.cs",
+              "RelativeDocumentMoniker": "frmDangKy.cs",
+              "ToolTip": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmDangKy.cs",
+              "RelativeToolTip": "frmDangKy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T07:09:58.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "frmDangKy.cs [Design]",
+              "DocumentMoniker": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmDangKy.cs",
+              "RelativeDocumentMoniker": "frmDangKy.cs",
+              "ToolTip": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmDangKy.cs [Design]",
+              "RelativeToolTip": "frmDangKy.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T07:09:55.97Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "frmLoaiLinhKien.cs",
+              "DocumentMoniker": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmLoaiLinhKien.cs",
+              "RelativeDocumentMoniker": "frmLoaiLinhKien.cs",
+              "ToolTip": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmLoaiLinhKien.cs",
+              "RelativeToolTip": "frmLoaiLinhKien.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAqwGIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T06:55:59.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "frmLoaiLinhKien.cs [Design]",
+              "DocumentMoniker": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmLoaiLinhKien.cs",
+              "RelativeDocumentMoniker": "frmLoaiLinhKien.cs",
+              "ToolTip": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmLoaiLinhKien.cs [Design]",
+              "RelativeToolTip": "frmLoaiLinhKien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T06:55:55.398Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "frmLinhKien.cs",
+              "DocumentMoniker": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmLinhKien.cs",
+              "RelativeDocumentMoniker": "frmLinhKien.cs",
+              "ToolTip": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmLinhKien.cs",
+              "RelativeToolTip": "frmLinhKien.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwC4AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T06:51:34.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmLinhKien.cs [Design]",
+              "DocumentMoniker": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmLinhKien.cs",
+              "RelativeDocumentMoniker": "frmLinhKien.cs",
+              "ToolTip": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmLinhKien.cs [Design]",
+              "RelativeToolTip": "frmLinhKien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T06:44:37.909Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "frmLogin.cs",
+              "DocumentMoniker": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmLogin.cs",
+              "RelativeDocumentMoniker": "frmLogin.cs",
+              "ToolTip": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmLogin.cs",
+              "RelativeToolTip": "frmLogin.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAApwFoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T06:27:35.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "QLLinhKienContext.cs",
+              "DocumentMoniker": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\Models\\QLLinhKienContext.cs",
+              "RelativeDocumentMoniker": "Models\\QLLinhKienContext.cs",
+              "ToolTip": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\Models\\QLLinhKienContext.cs",
+              "RelativeToolTip": "Models\\QLLinhKienContext.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAIwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T06:00:09.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T05:52:33.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frmMain.cs [Design]",
+              "DocumentMoniker": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmMain.cs",
+              "RelativeDocumentMoniker": "frmMain.cs",
+              "ToolTip": "D:\\.NET\\BaoCaoCuoiKy\\BaiCuoiKy\\frmMain.cs [Design]",
+              "RelativeToolTip": "frmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T05:52:25.75Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 78,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
